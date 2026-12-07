@@ -1,98 +1,211 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A student blog sharing school stories, activities, campus life and student experiences.">
+    <title>Student Blog | Home</title>
     <link rel="stylesheet" href="style.css">
-    <title>BLOG</title>
 </head>
+
 <body>
-    <div class="container">
-      
-    <div class="logoo"><h2>
-     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-archive-fill" viewBox="0 0 16 16">
-  <path d="M12.643 15C13.979 15 15 13.845 15 12.5V5H1v7.5C1 13.845 2.021 15 3.357 15zM5.5 7h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1 0-1M.8 1a.8.8 0 0 0-.8.8V3a.8.8 0 0 0 .8.8h14.4A.8.8 0 0 0 16 3V1.8a.8.8 0 0 0-.8-.8z"/>
-</svg>     STUDENT BLOG</h2> </div>
 
-<div class="list">
-<ul>
-  <li><a href="index.html" class="Home">Home</a></li>
-  <li><a href="Blog.html" class="Blog">Blog</a></li>
-  <li><a href="About.html" class="About">About</a></li>
-  <li><a href="Contact.html" class="Contact">Contact</a></li>
-</ul> </div><br> <br> <br>
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25"
+                    fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M12.643 15C13.979 15 15 13.845 15 12.5V5H1v7.5C1 13.845 2.021 15 3.357 15zM5.5 7h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1 0-1M.8 1a.8.8 0 0 0-.8.8V3a.8.8 0 0 0 .8.8h14.4A.8.8 0 0 0 16 3V1.8a.8.8 0 0 0-.8-.8z"/>
+                </svg>
+                <span>STUDENT BLOG</span>
+            </a>
 
-</div>
+<button class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="Blog.html">Blog</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+            <ul class="nav-links" id="primary-navigation">
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="home-hero">
+            <div class="hero-content">
+                <span class="hero-tag">WELCOME TO OUR STUDENT BLOG</span>
+
+                <h1>
+                    Discover Stories.<br>
+                    Share Ideas. <span>Get Inspired.</span>
+                </h1>
+
+                <p>
+                    A vibrant space where ideas, creativity and voices come to life.
+                    Explore student stories, school activities, academic insights
+                    and experiences that make our school community special.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="Blog.html" class="btn-primary">Explore Our Blog</a>
+                    <a href="About.html" class="btn-secondary">Learn About Us</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="images.jpg" alt="School hostel and campus">
+            </div>
+        </section>
+
+        <!-- Featured Posts -->
+        <section class="featured-section">
+
+            <div class="section-heading">
+                <span>EXPLORE OUR SCHOOL</span>
+                <h2>Discover What Makes Us Special</h2>
+                <p>
+                    Take a look at our school environment, faculties,
+                    activities and beautiful spaces.
+                </p>
+            </div>
+
+            <div class="featured-grid">
+
+                <article class="feature-card">
+                    <img src="images.jpg" alt="School hostels">
+
+                    <div class="feature-content">
+                        <span class="card-category">CAMPUS LIFE</span>
+                        <h3>School Hostels</h3>
+                        <p>
+                            Check out the amazing hostels we have in school
+                            and discover more about campus accommodation.
+                        </p>
+                        <a href="Check Now!.html" class="card-link">Check Now →</a>
+                    </div>
+                </article>
+
+                <article class="feature-card">
+                    <img src="image.png" alt="School faculties">
+
+                    <div class="feature-content">
+                        <span class="card-category">ACADEMICS</span>
+                        <h3>Faculties</h3>
+                        <p>
+                            Explore the different faculties and discover
+                            the names of some faculty deans.
+                        </p>
+                        <a href="Click Here.html" class="card-link">Explore Faculties →</a>
+                    </div>
+                </article>
+
+                <article class="feature-card">
+                    <img src="img-20240217-wa0020.webp" alt="School activities">
+
+                    <div class="feature-content">
+                        <span class="card-category">EVENTS</span>
+                        <h3>School Activities</h3>
+                        <p>
+                            Discover the exciting activities and events
+                            happening within the school premises.
+                        </p>
+                        <a href="seemore.html" class="card-link">See More →</a>
+                    </div>
+                </article>
+
+                <article class="feature-card">
+                    <img src="garden.jpg" alt="Beautiful school gardens">
+
+                    <div class="feature-content">
+                        <span class="card-category">ENVIRONMENT</span>
+                        <h3>School Gardens</h3>
+                        <p>
+                            Learn more about the beautiful gardens
+                            and relaxing outdoor spaces in our school.
+                        </p>
+                        <a href="Learn More.html" class="card-link">Learn More →</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <h3>STUDENT BLOG</h3>
+            <p>A space for stories, ideas and inspiration.</p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="Blog.html">Blog</a>
+                <a href="About.html">About</a>
+                <a href="Contact.html">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © 2025 Student Blog. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
 
 
 
-<div class="main">
+<script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
 
-    <div class="main-text">
-        <h4>Welcome to Our<br> Student Blog.</h4>
-        <p>A vibrant space where ideas, creativity,<br> and voices come to life. Here, you'll find articles, stories, updates, <br>and reflections written by students, teachers, and staff. From academ<br>ic tips and event highlights to personal experiences and creative writing.  </p>
-</div>
+    if (menuToggle && navLinks) {
 
-<div class="main-text2">
-        <h4>Welcome to Our <br> Student Blog.</h4>
-        <p>This isn't just a blog — it's your space to speak, share, and shine! From <br>student stories and classroom adventures to creative writing and event cove<br>rage, every post reflects the energy and imagination of our school. Dive in, <br>be inspired, and maybe even contribute your own story!</p>
-</div>
-    </div>
+        menuToggle.addEventListener("click", function () {
+            const isOpen = navLinks.classList.toggle("is-open");
 
+            menuToggle.classList.toggle("active", isOpen);
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
+        });
 
-<p id="one">FEATURED POSTS.</p>
+        navLinks.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", function () {
+                navLinks.classList.remove("is-open");
+                menuToggle.classList.remove("active");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
+            });
+        });
 
-
-
-    <div class="hero-section">
-
-
-        <div class="card" style="width: 18rem;">
-  <img src="images.jpg" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">SCHOOL HOSTELS</h5>
-    <p class="card-text">Check Out The Amazing Hostels We Have In School!</p>
-    <a href="Check Now!.html" >Check Now!</a>
-  </div>
-</div>
-
-
-
-<div class="card" style="width: 18rem;">
-  <img src="image.png" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">FACULTIES</h5>
-    <p class="card-text">View The Name Of The Deans Of Some Faculties!</p>
-    <a href="Click Here.html" >Click Here</a>
-  </div>
-</div>
+        window.addEventListener("resize", function () {
+            if (window.innerWidth > 768) {
+                navLinks.classList.remove("is-open");
+                menuToggle.classList.remove("active");
+                menuToggle.setAttribute("aria-expanded", "false");
+            }
+        });
+    }
+</script>
+</body>
+</html>
 
 
-<div class="card" style="width: 18rem;">
-  <img src="img-20240217-wa0020.webp" alt="...">
- <div class="card-body">
-    <h5 class="card-title">School Activities</h5>
-    <p class="card-text">Superb Activities Done in the School Premises!</p>
-    <a href="seemore.html" >See More</a>
-  </div>
-</div>
 
-
-  <div class="card" style="width: 18rem;">
-  <img src="garden.jpg" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">GARDENS</h5>
-    <p class="card-text">Learn More About Our Beautiful And Awesome Gardens.</p>
-    <a href="Learn More.html" >Learn More</a>
-  </div>
-  </div>
-
-
-</div>
-  </div>
- 
-
-
-    </div>
 </body>
 </html>
